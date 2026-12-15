@@ -1,0 +1,22 @@
+{
+  "manifest_version": 3,
+  "minimum_chrome_version": "111",
+  "name": "X 浏览量",
+  "version": "1.1.0",
+  "description": "在 X 的帖子列表里显示浏览量，悬停可查看完整数字。",
+  "icons": {
+    "16": "icons/views-16.png",
+    "32": "icons/views-32.png",
+    "48": "icons/views-48.png",
+    "128": "icons/views-128.png"
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://x.com/*", "https://twitter.com/*"],
+      "js": ["views.js"],
+      "css": ["views.css"],
+      "run_at": "document_start",
+      "world": "MAIN"
+    }
+  ]
+}
